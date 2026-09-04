@@ -1,0 +1,10 @@
+## Ring ScriptableObject Example
+# Unity Inspector - Ring ScriptableObject
+
+Weapon Name -> Ring Of The Coward
+
+Description -> An ancient ring belonging to the cowardly knight. Using it allows you to teleport a few meters in the direction you are facing.
+
+Mana Cost -> 30
+
+Cooldown -> 10

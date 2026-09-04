@@ -8,7 +8,7 @@ using UnityEngine;
 
 // Namespaces act as virtual folders to organize code architecture, 
 // prevent name collisions, and cleanly group related scripts.
-namespace Game.SO.MagicalWeapons
+namespace Game.SO
 {
     // MagicalWeapons is a class that inherits from ScriptableObject, which allows you to create custom assets in Unity.
     // It also implements the IActivatable interface, which means it must provide an implementation for the Activate method defined in that interface.
